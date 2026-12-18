@@ -12,6 +12,10 @@ app.get("/api/about",(req,res)=>{
     res.send("This is the about page");
 });
 
+app.get("/api/contact",(req,res)=>{
+    res.send("This is the contact page");
+});
+
 const PORT = 3000;
 
 app.listen(PORT, () => {
