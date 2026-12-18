@@ -8,6 +8,10 @@ app.get("/", (req, res) => {
     res.send("Server is running successfully!");
 });
 
+app.get("/about",(req,res)=>{
+    res.send("This is the about page");
+});
+
 const PORT = 3000;
 
 app.listen(PORT, () => {
