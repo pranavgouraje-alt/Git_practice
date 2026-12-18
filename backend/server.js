@@ -15,6 +15,7 @@ app.get("/api/about",(req,res)=>{
 app.get("/api/contact",(req,res)=>{
     res.send("This is the contact page");
 });
+// this is the route for the contact page
 
 const PORT = 3000;
 
