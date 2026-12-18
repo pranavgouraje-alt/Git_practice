@@ -8,7 +8,7 @@ app.get("/", (req, res) => {
     res.send("Server is running successfully!");
 });
 
-app.get("/about",(req,res)=>{
+app.get("/api/about",(req,res)=>{
     res.send("This is the about page");
 });
 
